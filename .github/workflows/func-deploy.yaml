@@ -19,7 +19,7 @@ jobs:
       - name: Install func cli
         uses: functions-dev/action@main
         with:
-          binarySource: https://mirror.openshift.com/pub/cgw/serverless-functions/2.0.1/func-linux-amd64.tar.gz
+          binarySource: https://github.com/maschmid/func-artifacts/releases/download/prod/func-linux-amd64.tar.gz
           binarySubpath: func
           name: func
       - name: Deploy function
