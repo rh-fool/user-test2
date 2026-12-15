@@ -1,0 +1,9 @@
+# $schema: https://raw.githubusercontent.com/knative/func/main/schema/func_yaml-schema.json
+# yaml-language-server: $schema=https://raw.githubusercontent.com/knative/func/main/schema/func_yaml-schema.json
+specVersion: 0.40.0
+name: user-test2
+runtime: node
+registry: image-registry.openshift-image-registry.svc:5000/user-test
+namespace: user-test
+deployer: knative
+created: 2026-12-15T15:53:53.117852357Z
