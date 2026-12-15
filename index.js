@@ -20,6 +20,7 @@ const handle = async (context, body) => {
   // YOUR CODE HERE
   context.log.info("query", context.query);
   context.log.info("body", body);
+  // bla
 
   return {
     body: "OK",
